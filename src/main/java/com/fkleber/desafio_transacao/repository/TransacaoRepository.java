@@ -1,0 +1,25 @@
+package com.fkleber.desafio_transacao.repository;
+
+import com.fkleber.desafio_transacao.entity.TransacaoEntity;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.stereotype.Repository;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * Repository para gerenciar transações em memória
+ */
+@Slf4j
+@Repository
+public class TransacaoRepository {
+    private final List<TransacaoEntity> transacoes = new ArrayList<>();
+
+    /**
+     * Salva uma transação na memória
+     */
+    public void salvar(TransacaoEntity transacao) {
+        transacoes.add(transacao);
+        log.info("Transação salva: {}", transacao);
+    }
+}
