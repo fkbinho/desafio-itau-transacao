@@ -23,4 +23,12 @@ public class TransacaoRepository {
         transacoes.add(transacao);
         log.info("Transação salva: {}", transacao);
     }
+
+    /**
+     * Remove todas as transações da memória
+     */
+    public void removerTodas() {
+        transacoes.clear();
+        log.info("Todas as transações foram removidas");
+    }
 }

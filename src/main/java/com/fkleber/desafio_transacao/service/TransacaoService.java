@@ -51,6 +51,15 @@ public class TransacaoService {
     }
 
     /**
+     * Remove todas as transações armazenadas.
+     */
+    public void removerTodas() {
+        log.info("Iniciando limpeza de todas as transações");
+        transacaoRepository.removerTodas();
+        log.info("Limpeza concluída com sucesso");
+    }
+
+    /**
      * Converte um DTO de transação para a entidade de transação.
      */
     private TransacaoEntity converteDtoParaEntidade(TransacaoRequestDTO transacaoDTO) {
