@@ -17,6 +17,6 @@ import java.time.OffsetDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class TransacaoEntity {
-    private BigDecimal valor;
+    private Double valor;
     private OffsetDateTime dataHora;
 }

@@ -17,8 +17,8 @@ import java.math.BigDecimal;
 @AllArgsConstructor
 public class EstatisticaEntity {
     private long count;
-    private BigDecimal sum;
-    private BigDecimal avg;
-    private BigDecimal min;
-    private BigDecimal max;
+    private Double sum;
+    private Double avg;
+    private Double min;
+    private Double max;
 }
