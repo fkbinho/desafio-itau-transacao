@@ -64,7 +64,7 @@ public class TransacaoService {
      */
     private TransacaoEntity converteDtoParaEntidade(TransacaoRequestDTO transacaoDTO) {
         return new TransacaoEntity(
-                transacaoDTO.getValor() != null ? BigDecimal.valueOf(transacaoDTO.getValor()) : null,
+                transacaoDTO.getValor(),
                 transacaoDTO.getDataHora()
         );
     }
